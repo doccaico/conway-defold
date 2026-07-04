@@ -1,0 +1,24 @@
+key_trigger {
+  input: KEY_R
+  action: "randomize"
+}
+key_trigger {
+  input: KEY_SPACE
+  action: "pause"
+}
+key_trigger {
+  input: KEY_LSHIFT
+  action: "lshift"
+}
+key_trigger {
+  input: KEY_SLASH
+  action: "help"
+}
+key_trigger {
+  input: KEY_UP
+  action: "speed_up"
+}
+key_trigger {
+  input: KEY_DOWN
+  action: "speed_down"
+}

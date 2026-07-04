@@ -1,0 +1,16 @@
+tile_set: "/cell.tilesource"
+layers {
+  id: "layer"
+  z: 0.0
+  cell {
+    x: 0
+    y: 0
+    tile: 1
+  }
+  cell {
+    x: 119
+    y: 79
+    tile: 1
+  }
+}
+material: "/builtins/materials/tile_map.material"

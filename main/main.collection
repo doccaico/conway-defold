@@ -1,0 +1,22 @@
+name: "main"
+scale_along_z: 0
+embedded_instances {
+  id: "go"
+  data: "components {\n"
+  "  id: \"tilemap\"\n"
+  "  component: \"/grid.tilemap\"\n"
+  "}\n"
+  "components {\n"
+  "  id: \"game\"\n"
+  "  component: \"/main/game.script\"\n"
+  "}\n"
+  ""
+}
+embedded_instances {
+  id: "help_container"
+  data: "components {\n"
+  "  id: \"help\"\n"
+  "  component: \"/help.gui\"\n"
+  "}\n"
+  ""
+}
