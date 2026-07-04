@@ -20,7 +20,7 @@ scale = 0.01
 scale_mode = downscale_fit
 
 [project]
-title = Empty Project
+title = CGOL
 
 [tilemap]
 max_tile_count = 9600
