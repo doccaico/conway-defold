@@ -8,8 +8,8 @@ layers {
     tile: 1
   }
   cell {
-    x: 119
-    y: 79
+    x: 79
+    y: 119
     tile: 1
   }
 }

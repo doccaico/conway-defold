@@ -1,0 +1,135 @@
+script: "/main/main.gui_script"
+fonts {
+  name: "game_font"
+  font: "/game_font.font"
+}
+nodes {
+  position {
+    x: 159.0
+    y: 133.0
+  }
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  color {
+    x: 0.15686275
+    y: 0.15686275
+    z: 0.19607843
+  }
+  type: TYPE_BOX
+  id: "box-randomize"
+  adjust_mode: ADJUST_MODE_STRETCH
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  type: TYPE_TEXT
+  text: "Randomize (R)"
+  font: "game_font"
+  id: "randomize"
+  parent: "box-randomize"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 159.0
+    y: 43.0
+  }
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  color {
+    x: 0.15686275
+    y: 0.15686275
+    z: 0.19607843
+  }
+  type: TYPE_BOX
+  id: "box-start-pause"
+  adjust_mode: ADJUST_MODE_STRETCH
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  type: TYPE_TEXT
+  text: "Start/Pause (SPACE)"
+  font: "game_font"
+  id: "pause"
+  parent: "box-start-pause"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 481.0
+    y: 133.0
+  }
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  color {
+    x: 0.15686275
+    y: 0.15686275
+    z: 0.19607843
+  }
+  type: TYPE_BOX
+  id: "box-speed-up"
+  adjust_mode: ADJUST_MODE_STRETCH
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  type: TYPE_TEXT
+  text: "SpeedUp (UP)"
+  font: "game_font"
+  id: "speed_up"
+  parent: "box-speed-up"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 481.0
+    y: 43.0
+  }
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  color {
+    x: 0.15686275
+    y: 0.15686275
+    z: 0.19607843
+  }
+  type: TYPE_BOX
+  id: "box-speed-down"
+  adjust_mode: ADJUST_MODE_STRETCH
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  size {
+    x: 318.0
+    y: 86.0
+  }
+  type: TYPE_TEXT
+  text: "SpeedDown (DOWN)"
+  font: "game_font"
+  id: "speed_down"
+  parent: "box-speed-down"
+  inherit_alpha: true
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT
